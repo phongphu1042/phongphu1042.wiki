@@ -1,0 +1,21 @@
+''nghiêng''<br/>
+'''đậm'''
+'''''đậm nghiêng'''''
+
+==Tên đề mục==
+Đây là đoạn văn luôn nằm sát lề trái.
+:Đây là đoạn văn bị thụt đầu dòng
+
+*ý 1
+*ý 2
+**ý 2.1
+**ý 2.2
+
+#ý 1
+#:chú thích thêm
+
+#ý 2
+
+[http://www.ikariam.vn/ Trò chơi dàn trận Ikariam]<br/>
+
+"[http://www.ikariam.vn/ Thế giới Alpha] Trò chơi dàn trận [[Ikariam]]".<br/>
